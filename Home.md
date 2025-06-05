@@ -4,4 +4,4 @@
 Before you can use the trails, you need to set some things up. 
 
 1. Create an empty game object, name it whatever you want, and attach the “Trail Manager” script.
-![here](wiki/images)
+![](wiki/images/set_up.png)
