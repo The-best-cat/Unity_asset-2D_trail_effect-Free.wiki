@@ -58,11 +58,3 @@ Or this line:
 gameObject.gameObject.IsSpawningTrail();();
 ```
 ***
-### Destroy Some Inactive Trails
-This trail manager uses object pooling, which might cause a lot (and I mean A LOT!) of inactive trail objects being pooled in the scene. 
-
-If you find it too disturbing, the manager can automatically destroy some of them for you if too much time has passed since the last trail ended, but you can also call this function to destroy them manually:
-```
-BlackCatTrail.TrailManager.Instance.DestroyTrail(int);
-```
-“int” is an integer that represents the number of inactive trail objects you wish to destroy. 
