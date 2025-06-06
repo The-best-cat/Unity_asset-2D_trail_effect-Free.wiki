@@ -4,7 +4,7 @@
 
 ## Base
 
-* **[Home](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/wiki/Home%E2%80%90zh_hk)**
+* **[Home](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/wiki/Home%E2%80%90en_gb)**
 * **[Set Up](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/wiki/Set-Up%E2%80%90zh_hk)**
 * **FAQ** (Unavailable yet)
 
