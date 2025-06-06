@@ -1,3 +1,5 @@
+### **This feature is exclusive to Pro version**
+
 I made some events that you can subscribe to.
 
 # onProfileChanged
