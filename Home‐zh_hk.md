@@ -28,7 +28,7 @@
 
 本 Wiki 包含免費版和付費版的所有功能，付費版獨有的功能將標記為**PRO ONLY FEATURE**或在前面標有*星號。
 
-你可以在這裏或者在資源商店下載免費版。如果你覺得這個工具對你有幫助，並且希望擁有完整的功能，可以考慮購買付費版哦~
+你可以在這裏或者在[資源商店](https://assetstore.unity.com/packages/tools/particles-effects/2d-trail-effect-free-321665)下載免費版。如果你覺得這個工具對你有幫助，並且希望擁有完整的功能，可以考慮購買[付費版](https://assetstore.unity.com/packages/tools/particles-effects/2d-trail-effect-pro-321931)哦~
 
 首先，我們不妨[在這裏](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/wiki/Set-Up)看看怎麽進行初始設定吧！
 
