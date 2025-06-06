@@ -1,4 +1,4 @@
-**This feature is exclusive to Pro version**
+### **This feature is exclusive to Pro version**
 
 I added some extension methods so you ~~and I~~ can write shorter code.
 
