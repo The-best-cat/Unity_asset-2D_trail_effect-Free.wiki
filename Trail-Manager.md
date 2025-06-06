@@ -18,5 +18,3 @@ If you really can't stand the sea of pooled trail objects, you can call this fun
 BlackCatTrail.TrailManager.Instance.DestroyTrail(int);
 ```
 “int” is an integer that represents the number of pooled trail objects you wish to destroy.
-
-***
