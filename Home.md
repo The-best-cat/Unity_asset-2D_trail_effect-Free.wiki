@@ -28,7 +28,7 @@ Welcome to 2D Trail Effect Wiki. This documentation will help you learn how to u
 
 This wiki contains all the features of the free version and pro version. Pro version exclusive features will be marked as **PRO ONLY FEATURE** or marked by a * in front.
 
-You can download the free version here or in the asset store. If you find this tool useful and would like to have the full set of features, consider buying the Pro version.
+You can download the free version here or in the [asset store](https://assetstore.unity.com/packages/tools/particles-effects/2d-trail-effect-free-321665). If you find this tool useful and would like to have the full set of features, consider buying the [Pro](https://assetstore.unity.com/packages/tools/particles-effects/2d-trail-effect-pro-321931) version.
 
 As a start, why don't we [visit this page](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/wiki/Set-Up%E2%80%90en_gb#set-up) and learn how to set this tool up first?
 
