@@ -1,7 +1,7 @@
 I added some extension methods so you ~~and I~~ can write shorter code.
 
 # Game Object
-## GetTrailInstance()
+### GetTrailInstance()
 This returns the trail instance attached to the game object. 
 
 Instead of writing
@@ -13,7 +13,9 @@ You can just write
 gameObject.GetTrailInstance();
 ```
 
-## StartTrail()
+***
+
+### StartTrail()
 This will start a trail from the game object.
 
 Originally, you need to write
@@ -27,7 +29,9 @@ Now, just write
 gameObject.StartTrail();
 ```
 
-## StopTrail()
+***
+
+### StopTrail()
 This will stop the trail of the game object.
 
 Originally, you need to write
@@ -41,7 +45,9 @@ Now, just write
 gameObject.StopTrail();
 ```
 
-## IsSpawningTrail()
+***
+
+### IsSpawningTrail()
 This tells you if the game object is spawning a trail.
 
 Instead of writing
@@ -66,7 +72,9 @@ if (instance.IsSpawningTrail)
 ```
 This approach actually improves performance as well.
 
-## IsTrailObject()
+***
+
+### IsTrailObject()
 When you want to check if a game object is a trail object, instead of writing
 ```
 the_gameobject.TryGetComponent(out var TrailObject);
@@ -76,7 +84,9 @@ Just write
 the_gameobject.IsTrailObject();
 ```
 
-## GetTrailSource()
+***
+
+### GetTrailSource()
 This is when you want to get the game object that is spawning the trail object, you can write
 ```
 GameObject trailSource = the_trailobject.GetTrailSource();
