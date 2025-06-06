@@ -1,4 +1,4 @@
-Pro version exclusive features are marked with a *.
+##### Pro version exclusive features are marked with a *.
 
 # Trail Instance
 This is where you customise your trails. Each field will be explained below.
