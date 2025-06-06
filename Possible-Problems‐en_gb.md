@@ -1,8 +1,8 @@
-# Gap Inconsistency
-Due to frame-rate inconsistency which causes the delta time to be imprecise, inconsistent gaps between each trail object are possible. I implemented some calculations to calculate the spawn positions as precisely as possible so that you will likely not notice it, but I can’t guarantee the inconsistent gaps will never appear.
+# 間隔不一致
+由於每一幀之間的間隔都不一致導致delta time會不精確，因此每個拖尾物件之間可能存在不一致的間隙。我已經在每次生成拖尾物件前盡可能精確地計算了生成位置，就算有奇怪的間隙你應該也不會注意到，但我無法保證奇怪的間隙永遠不會出現。
 
-# Auto Stop On Destroy
-This tool can automatically stop trails if the game objects are destroyed or disabled. However, I cannot guarantee that it always stops before object destruction. If you get into cases where it doesn’t, simply stop the trails before destroying the game objects. But in general, it should work 99.9% of the time.
+# 銷毀後可能不會自動停止拖尾
+游戲物件被停用或者被銷毀之後，會自動停止生成拖尾，但是我沒辦法保證它每次都能在游戲物件被銷毀前停止生成。如果你遇到這種情況，只需要手動在游戲被銷毀前把拖尾停止即可。不過如無意外，它應該在99.9%的情況下都能自動幫你處理。
 
-# Game Scene Maximisation Failure
-Unity throws an error when I try to maximise the game scene after modifying the animation curve. This is a Unity bug as far as I know, and it shouldn’t affect the game. If you don’t want to see this, the only work around currently is to **1)** restart the editor everytime which probably no one would do, or **2)** click on **Window/Layouts/Reset All Layouts** every time after you edit the animation curve. Otherwise, just ignore it. _**This problem should be fixed on version 6000.2.0a2 according to the Unity team.**_
+# Play Mode 最大化場景出錯
+我修改動畫曲線後在Play Mode打算最大化場景的時候，Unity 會拋出Error。據我所知，這是一個Unity的Bug，應該不會影響到遊戲本身。如果你不想看到這個Error，目前的解決方法是**1）** 每次都重新啟動Editor（不要告訴我你真的會這樣子）；或者**2）** 每次編輯完動畫曲線之後，點擊**視窗/版面配置/重設所有版面配置**。不然，忽略它即可。_**根據Unity團隊的說法，這個問題在6000.2.0a2版本中已經被修復。**_
