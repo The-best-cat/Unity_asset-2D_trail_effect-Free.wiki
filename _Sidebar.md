@@ -1,6 +1,6 @@
 # Languages
 **English (UK)**  
-**Chinese (Traditional)**
+**中文（繁體）**
 
 ## Base
 
