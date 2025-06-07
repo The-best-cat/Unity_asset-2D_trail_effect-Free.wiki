@@ -45,10 +45,12 @@ BlackCatTrail.TrailManager.Instance.DestroyTrail(int);
 
 啟動偵錯後，你可以將場景中的遊戲物件拖曳到**偵錯遊戲物件（Debug Game Object）** 欄位中。它會告訴你該遊戲物件是否正在生成拖尾、由哪個處理器負責（按 **Ping Processor** 在 hierarchy 中追蹤它）以及該拖尾的活躍拖尾物件數量。
 
+還有兩個按鈕**開始拖尾（Start Trail）** 和**停止拖尾（Stop Trail）** 讓你可以在偵錯模式下手動開始和停止生成拖尾。
+
 同時，在 hierarchy 中，處理器將以藍色高亮顯示，被偵錯遊戲物件的拖尾使用過且尚未被其他拖尾使用的池化拖尾物件將以紅色高亮顯示，偵錯遊戲物件的拖尾的活躍拖尾物件將以綠色高亮顯示。
 
-如果偵錯資訊沒有實時更新，把滑鼠在那裡晃一晃，它就會馬上更新了。
+![](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/blob/main/wiki/images/a6769245-68bf-4ac9-81d5-58ec4007050b.png)
 
-還有兩個按鈕**開始拖尾（Start Trail）** 和**停止拖尾（Stop Trail）** 讓你可以在偵錯模式下手動開始和停止生成拖尾。
+如果偵錯資訊沒有實時更新，用滑鼠在那裡晃一晃，它就會馬上更新了。
 
 ### 請避免在不需要時開啟偵錯模式。
