@@ -45,10 +45,12 @@ At the bottom, you will see a **Debug Mode** toggle. If you turn it on, it will 
 
 When debugging is activated, you can drag a game object in your scene into the **Debug Game Object** field. It will then display whether the game object is spawning a trail, which processor is responsible for it (press **Ping Processor** to ping it in the hierarchy) and the amount of active trail object of the trail.
 
+There are also 2 buttons **Start Trail** and **Stop Trail** so you can manually start and stop them in debug mode.
+![](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/blob/main/wiki/images/5f175b67-1d79-4caa-b737-7461aff33378.png)
+
 In the meantime, in the hierarchy, the processor will be highlighted by blue, the pooled trail objects that were used by the trail of the debug game object and were not yet used by other trails will be hightlighted by red, and the active trail objects of the trail of the debug game object will be hightlighted by green. 
+![](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/blob/main/wiki/images/3564716b-0524-4c0c-be41-767d262f50a1.png)
 
 If the debugging information is not being updated, simply hover your mouse there and it will update immediately. 
-
-There are also 2 buttons **Start Trail** and **Stop Trail** so you can manually start and stop them in debug mode.
 
 ### Please avoid turning debug mode on when you don't need it.
