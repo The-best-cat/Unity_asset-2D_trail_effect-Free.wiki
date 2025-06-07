@@ -34,7 +34,7 @@ Profile allows you to save a trail instance and load it on other trail instances
 * **Delete an existing profile:** Select the profile on the **Profile** field, then click **Delete**.  
 * **Rename an existing profile:** Select the profile on the **Profile** field, type the new name into the **Profile Identifier** field, then click **Rename**.
 
-When creating a profile, if there is already a profile with the same identifier, that profile will be overridden by the new one, and every asset that has the trail instance conponent and the prodile identifier is the same as the new one created will all be updated.
+When creating a profile, if there is already a profile with the same identifier, that profile will be overridden by the new one, and every game object and prefab that has the trail instance conponent and the prodile identifier is the same as the new one created will all be updated.
 
 ### Switch Profile At Runtime
 To change the profile of a trail instance, call this function:
