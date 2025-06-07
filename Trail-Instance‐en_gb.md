@@ -100,6 +100,8 @@ To enable auto-start by speed, select **ABOVE_WORLD_SPEED** or **ABOVE_LOCAL_SPE
 
 Those 2 works basically the same. However, world speed is the speed relative to the world, where the local speed is the speed relative to the rotation of the game object.
 
+To make this work, you need to move the game object using the **Rigidbody2D** by **linear velocity**. The Rigidbody2D needs to be dynamic and with **simulated** turned on.
+
 ### Auto Stop
 You can choose from 3 types of built-in conditions: **AUTO_START_CONDITION_NOT_MET**, **AFTER_TIME** or **AFTER_DISTANCE**.
 
