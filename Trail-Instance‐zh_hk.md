@@ -100,6 +100,8 @@ gameObject.GetTrailInstance().SetProfile(string);
 
 這兩個選項基本上相同，但是世界速度指的是相對於世界的速度，而本體速度指的是相對於遊戲物件旋轉面相的速度（好難解釋）。
 
+如果要使用這個功能，你需要使用 **Rigidbody2D** 以 **線性速度（linear velocity）** 移動遊戲物件。 Rigidbody2D 必須是動態（dynamic）的，並且必須開啓 **simulated** 。
+
 ### 自動停止
 您可以從 3 種內建條件中進行選擇：**AUTO_START_CONDITION_NOT_MET**、**AFTER_TIME** 或 **AFTER_DISTANCE**。
 
