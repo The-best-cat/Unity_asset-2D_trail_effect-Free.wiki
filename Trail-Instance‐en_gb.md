@@ -26,7 +26,7 @@
 # Trail Instance
 This is where you customise your trails. Each field will be explained below.
 
-## *Profile
+## Profile (PRO ONLY FEATURE)
 Profile allows you to save a trail instance and load it on other trail instances, saving you the time and energy to copy and paste the values over and over again.
 
 * **Create a profile:** Give it an identifier (aka a name) on the **Profile Identifier** field, and click **Create**.  
@@ -47,7 +47,7 @@ Or if you are already holding the reference to the trail instance, just call Set
 ## Order In Layer
 As straightforward as it is, controls the **Order In Layer** field on the sprite renderer component. 
 
-## *Trail Sprite
+## Trail Sprite (PRO ONLY FEATURE)
 If you want your trail to have different sprites instead of just using the game object's sprite, you can set this field to **SPECIFIC**.
 
 When you do, you will see 2 fields: **Sprites** and **Appear Order**.
@@ -80,7 +80,7 @@ If **Exponential** easing is selected, you can adjust the exponent within a rang
 
 Feel free to use the easing equations in your own project if you need them. They are in the BlackCatTrail.Equations class.
 
-### *Animation Curve
+### Animation Curve (PRO ONLY FEATURE)
 If you want more customisations than just built-in easing equations, you can adjust the animation curve however you want in the **Scale Curve** field.
 
 ## Lifespan
@@ -90,7 +90,7 @@ To immediately spawn a trail object after a trail started, toggle **Spawn Trail 
 
 If you want the trail to immediately disappear after it is stopped, toggle **Disable All Trail On Stop**.
 
-## *Auto Start And Stop (Experimental)
+## Auto Start And Stop (PRO ONLY FEATURE) (Experimental)
 You can specify the condition for the game object to automatically start and stop a trail.
 
 ### Auto Start
@@ -133,7 +133,7 @@ This is the condition to spawn each trail object when a trail is active. There a
 
 **DISTANCE_MOVED:** A trail obejct will spawn after the game object has moved in total for a specific distance regardless of its current position.
 
-## *Trail Physical Collision
+## Trail Physical Collision (PRO ONLY FEATURE)
 If you want to detect collisions with the trails, you can toggle **Enable Trail Collision** on. You will then see 2 more fields: **Collider Size Multiplier** and **Allow Collision Period**.
 
 ### Collision Size
