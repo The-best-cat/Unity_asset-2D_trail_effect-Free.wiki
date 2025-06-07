@@ -33,11 +33,22 @@ The time you want the manager to automatically clean up pooled trail objects sin
 ### Number Of Trail Remains
 Auto cleanup is amazing, but surely you might want it to leave some alone. This will be the number of pooled trail objects you want to keep after cleanup.
 
-***
-
-### Manual Clean Up
+## Manual Clean Up
 If you really can't stand the sea of pooled trail objects, you can call this function to destroy them manually:
 ```
 BlackCatTrail.TrailManager.Instance.DestroyTrail(int);
 ```
 “int” is an integer that represents the number of pooled trail objects you wish to destroy.
+
+# Debugging
+At the bottom, you will see a **Debug Mode** toggle. If you turn it on, it will be activated when you enter Play Mode.
+
+When debugging is activated, you can drag a game object in your scene into the **Debug Game Object** field. It will then display whether the game object is spawning a trail, which processor is responsible for it (press **Ping Processor** to ping it in the hierarchy) and the amount of active trail object of the trail.
+
+In the meantime, in the hierarchy, the processor will be highlighted by blue, the pooled trail objects that were used by the trail of the debug game object and were not yet used by other trails will be hightlighted by red, and the active trail objects of the trail of the debug game object will be hightlighted by green. 
+
+If the debugging information is not being updated, simply hover your mouse there and it will update immediately. 
+
+There are also 2 buttons **Start Trail** and **Stop Trail** so you can manually start and stop them in debug mode.
+
+### Please avoid turning debug mode on when you don't need it.
