@@ -143,7 +143,7 @@ This is the condition to spawn each trail object when a trail is active. There a
 If you want to detect collisions with the trails, you can toggle **Enable Trail Collision** on. You will then see 2 more fields: **Collider Size Multiplier** and **Allow Collision Period**.
 
 ### Collision Size
-To adjust the size of the collider box of the trail objects, you can provide a multiplier in the **Collider Size Multiplier** field. The x and y scale multiplier can be adjusted separetely. Note that the collider of the trail object is a box collider.
+To adjust the size of the collider box of the trail objects, you can provide a multiplier in the **Collider Size Multiplier** field. The x and y scale multiplier can be adjusted separately. Note that the collider of the trail object is a box collider.
 
 ### Collidable Time Period
 If you want the trail to only be collidable within a time period, you can adjust the slider in the **Allow Collision Period** field. It is a double slider, so you can adjust the time to enable and disable collision. The maximum time will be the lifespan of the trail.
