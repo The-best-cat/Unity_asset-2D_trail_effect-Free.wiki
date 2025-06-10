@@ -26,7 +26,7 @@
 # 拖尾設定（Trail Instance）
 你可以在此處自定義你的拖尾，每個欄位的說明如下。
 
-## *設定檔
+## *設定檔（PRO ONLY FEATURE）
 設定檔可讓你儲存設定並將其載入到其他拖尾設定中，大幅節省你不斷複製貼上的時間和精力。
 
 * **建立設定檔**：在**設定檔識別碼（Profile Identifier）**欄位中為其指定識別碼（其實就是名稱），然後點擊**建立（Create）**。
@@ -47,7 +47,7 @@ gameObject.GetTrailInstance().SetProfile(string);
 ## 圖層順序（Order In Layer）
 很簡單就是控制精靈圖渲染器（Sprite Renderer）上的**圖層順序（Order In Layer）**欄位。
 
-## *拖尾精靈圖（Trail Sprite）
+## *拖尾精靈圖（Trail Sprite）（PRO ONLY FEATURE）
 如果你希望尾跡使用其他的精靈圖，而不僅僅是使用遊戲物件的精靈圖，你可以將此欄位設定為**SPECIFIC**。
 
 然後你會看到兩個欄位：**精靈圖（Sprites）**和**顯示順序（Appear Order）**。
@@ -82,7 +82,7 @@ gameObject.GetTrailInstance().SetProfile(string);
 
 如果你需要的話，這些緩動方程式你也可以在你自己的游戲裏面使用，它們在 BlackCatTrail.Equations 類別。
 
-### *動畫曲線
+### *動畫曲線（PRO ONLY FEATURE）
 如果你想要比內建緩動方程式更多的自定義功能，你可以在**縮放曲線（Scale Curve）**欄位中根據需要調整動畫曲線。
 
 ## 壽命（Lifespan）
@@ -92,7 +92,7 @@ gameObject.GetTrailInstance().SetProfile(string);
 
 如果希望拖尾在遊戲物件停止生成拖尾後馬上消失，請開啓**停止時停用所有尾跡（Disable All Trail On Stop）**。
 
-## *自動開始與停止拖尾（實驗性内容）
+## *自動開始與停止拖尾（實驗性内容）（PRO ONLY FEATURE）
 你可以指定遊戲物件自動開始和停止生成拖尾的條件。
 
 ### 自動開始
@@ -139,7 +139,7 @@ gameObject.GetTrailInstance().SetCustomAutoStop(() => buff_count == 0);
 
 **DISTANCE_MOVED**：當遊戲物件纍計移動了一定距離之後，就會產生拖尾物件。
 
-## *拖尾物理碰撞
+## *拖尾物理碰撞（PRO ONLY FEATURE）
 如果你想偵測與拖尾的碰撞，可以啟用**啟用拖尾碰撞（Enable Trail Collision）**，然後你會看到另外兩個欄位：**碰撞器尺寸乘數（Collider Size Multiplier）**和**允許碰撞時間段（Allow Collision Period）**。
 
 ### 碰撞大小
