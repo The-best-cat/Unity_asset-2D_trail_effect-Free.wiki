@@ -128,6 +128,8 @@ gameObject.GetTrailInstance().SetCustomAutoStop(() => buff_count == 0);
 
 這兩個方法必須寫在附加到該遊戲物件的腳本的 **Awake** 函數中。
 
+**請注意，自訂條件在更改設定檔後不會一同更改，請使用代碼重新設定自訂條件。**
+
 ## 生成條件（Spawn Condition）
 這是在拖尾生成時產生每個拖尾物件的條件，共有 3 個條件：**TIME**、**DISTANCE_SINCE_PREV** 和 **DISTANCE_MOVED**。
 
