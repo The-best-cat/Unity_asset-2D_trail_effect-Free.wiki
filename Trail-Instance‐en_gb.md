@@ -73,7 +73,7 @@ You can specify whether you want the size of the trail to be following the world
 **FIXED_SIZE:** You can provide the fixed scale in **Start Size** and **End Size** fields.
 
 ## Scale Over Time
-In order to make the size changes look smoother, you can choose from using ***CURVE** or **EASE** in the field **Scale Over Time Type**. (For free version, this field doesn't exist and you are only able to use **EASE**) 
+In order to make the size changes look smoother, you can choose from using **CURVE (PRO ONLY FEATURE)** or **EASE** in the field **Scale Over Time Type**. (For free version, this field doesn't exist and you are only able to use **EASE**) 
 
 ### Easing
 There are 4 types of easings built in: **Exponential**, **Sine**, **Circle** and **Elastic**. You can choose an easing type in the **Ease Type** field. 
