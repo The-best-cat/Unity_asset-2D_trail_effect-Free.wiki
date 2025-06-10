@@ -61,6 +61,8 @@ gameObject.GetTrailInstance().SetProfile(string);
 ## 拖尾顏色（Trail Colour）
 你可以控制拖尾的顏色隨時間漸變。如果啟用了**受緩動效果影響（Affected By Easing）**，則用來平滑拖尾大小的緩動效果或者動畫曲線**PRO ONLY FEATURE**也會套用於顏色變化上。
 
+還有，這個工具是使用 URP 渲染管道開發的，所以是支援顔色發光的（Bloom）。
+
 *顏色通常會被染色進精靈圖中，如果你希望設定的顏色完全覆蓋精靈圖的顏色，請啟用**覆蓋拖尾精靈（Override Trail Sprite）**。
 
 ## 拖尾尺寸
