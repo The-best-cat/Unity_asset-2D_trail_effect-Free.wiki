@@ -47,7 +47,7 @@ When debugging is activated, you can drag a game object in your scene into the *
 
 There are also 2 buttons **Start Trail** and **Stop Trail** so you can manually start and stop them in debug mode.
 
-In the meantime, in the hierarchy, the processor will be highlighted by blue, the pooled trail objects that were used by the trail of the debug game object and were not yet used by other trails will be hightlighted by red, and the active trail objects of the trail of the debug game object will be hightlighted by green. 
+In the meantime, in the hierarchy, the processor will be highlighted by blue, the pooled trail objects that were used by the trail of the debug game object and were not yet used by other trails will be highlighted by red, and the active trail objects of the trail of the debug game object will be hightlighted by green. 
 
 ![](https://github.com/The-best-cat/Unity_asset-2D_trail_effect-Free/blob/main/wiki/images/a6769245-68bf-4ac9-81d5-58ec4007050b.png)
 
