@@ -90,7 +90,7 @@ You can adjust the lifespan aka the existing time of a trail object in seconds i
 
 To immediately spawn a trail object after a trail started, toggle **Spawn Trail On Start** on.
 
-If you want the trail to immediately disappear after it is stopped, toggle **Disable All Trail On Stop**.
+If you want the trail to immediately disappear after it is stopped, toggle **Disable All Trail On Stop** on.
 
 ## Auto Start And Stop (PRO ONLY FEATURE) (Experimental)
 You can specify the condition for the game object to automatically start and stop a trail.
