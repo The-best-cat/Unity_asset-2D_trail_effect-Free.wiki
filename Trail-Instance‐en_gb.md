@@ -61,7 +61,7 @@ You can specify whether you want the sprite to be used in the order you provided
 ## Trail Colour
 You can control the colour gradient of the trail over time. If **Affected By Easing** is toggled on, then the easing or the animation curve **(PRO ONLY FEATURE)** used to smooth the size of the trail will also be applied to the colour.
 
-And yes, this asset is developed using the URP render pipeline, blooming colour is supported.
+And yes, this asset is developed using the URP render pipeline, so blooming colour is supported.
 
 *The colour will normally be tinted into the sprite colour. If you want the colour to override the colour of the sprite completely, toggle **Override Trail Sprite** on.
 
