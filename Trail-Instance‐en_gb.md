@@ -128,6 +128,8 @@ gameObject.GetTrailInstance().SetCustomAutoStop(() => buff_count == 0);
 
 Both of these methods should be written in the **Awake** function in a script that is attached to that game object.
 
+**Please note that the custom conditions will not be changed after profile changes. If you want to change the custom conditions on profile change, please manually set them using code.**
+
 ## Spawn Condition
 This is the condition to spawn each trail object when a trail is active. There are 3 conditions: **TIME**, **DISTANCE_SINCE_PREV** AND **DISTANCE_MOVED**.
 
