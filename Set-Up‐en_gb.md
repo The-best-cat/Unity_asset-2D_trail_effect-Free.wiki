@@ -76,6 +76,6 @@ BlackCatTrail.TrailManager.Instance.IsObjectSpawningTrails(gameObject);
 ***PRO ONLY FEATURE**
 Or this line:
 ```
-gameObject.gameObject.IsSpawningTrail();
+gameObject.IsSpawningTrail();
 ```
 ***
